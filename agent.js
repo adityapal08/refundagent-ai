@@ -1,4 +1,4 @@
-import readline from "node:readline/promises";
+import readline from "node:readline/promises";//for input from terminal
 import * as z from "zod";
 import { tool, createAgent, humanInTheLoopMiddleware } from "langchain";
 import { ChatGroq } from "@langchain/groq";
